@@ -11,7 +11,7 @@ import { seo } from "@/lib/seo";
  * Dr. Morgan Ellis is a fictional clinician. No qualifications, certifications, employment
  * history, awards, outcomes or personal history are stated, and none may be added here.
  * TODO(owner): replace this page with the real clinician's approved biography, verified
- * credentials and a rights-cleared portrait before launch (see the launch checklist).
+ * credentials and an authorized portrait before launch.
  */
 
 export const Route = createFileRoute("/about")({
@@ -98,9 +98,10 @@ function AboutPage() {
           </p>
         </div>
         <Note tone="outline" className="mt-10">
-          Dr. Morgan Ellis is a fictional clinician created for this website concept. The name, portrait and profile are
-          illustrative and do not describe a real person or an operating practice. No qualifications or professional history are
-          stated; a real clinician’s verified details would appear here.
+          Dr. Morgan Ellis is a fictional clinician created for this website concept. The name and
+          profile do not describe a real person or operating practice. The stock photograph by Usman
+          Yousaf is licensed through Unsplash and does not depict Dr. Ellis. No qualifications or
+          professional history are stated; a real clinician’s verified details would appear here.
         </Note>
       </Section>
 

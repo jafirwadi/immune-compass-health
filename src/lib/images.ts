@@ -4,10 +4,10 @@ const imageUrl = (filename: string) => `${import.meta.env.BASE_URL}images/${file
 
 export const images = {
   portrait: {
-    src: imageUrl("clinician-portrait.svg"),
-    width: 1536,
-    height: 1024,
-    alt: "Illustration of a fictional clinician",
+    src: imageUrl("dr-ellis-stock.jpg"),
+    width: 1440,
+    height: 1800,
+    alt: "Stock photograph of a doctor wearing a white coat and stethoscope",
   },
   eucalyptusLight: {
     src: imageUrl("eucalyptus-light.jpg"),

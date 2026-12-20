@@ -82,7 +82,18 @@ export function SiteFooter() {
                 </span>
               ))}
             </p>
-            <p>{BRAND.conceptNote} Nature photography from Unsplash.</p>
+            <p>
+              {BRAND.conceptNote} Nature photography from Unsplash. The clinician portrait is by{" "}
+              <a
+                href="https://unsplash.com/photos/man-in-white-dress-shirt-wearing-black-framed-eyeglasses-pTrhfmj2jDA"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-primary-foreground/40 underline-offset-2 hover:decoration-primary-foreground"
+              >
+                Usman Yousaf on Unsplash
+              </a>
+              .
+            </p>
           </div>
         </div>
 

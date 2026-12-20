@@ -72,7 +72,26 @@ function TermsPage() {
           heading: "Content and images",
           body: (
             <p>
-              Text and illustrations were created for this concept. The portrait of Dr. Morgan Ellis is a generated image of a fictional person and does not depict anyone real. Nature photographs are from Unsplash under its licence.
+              Text and illustrations were created for this concept. Dr. Morgan Ellis is fictional;
+              the stock portrait by{" "}
+              <a
+                href="https://unsplash.com/photos/man-in-white-dress-shirt-wearing-black-framed-eyeglasses-pTrhfmj2jDA"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-link"
+              >
+                Usman Yousaf on Unsplash
+              </a>{" "}
+              is not a photograph of Dr. Ellis and is used under the{" "}
+              <a
+                href="https://unsplash.com/license"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-link"
+              >
+                Unsplash License
+              </a>
+              . Nature photographs are also from Unsplash.
             </p>
           ),
         },
