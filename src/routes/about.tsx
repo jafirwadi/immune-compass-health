@@ -8,7 +8,7 @@ import { seo } from "@/lib/seo";
 
 /*
  * ILLUSTRATIVE PROFILE (pitch version)
- * Dr. Morgan Ellis is a fictional clinician. No qualifications, certifications, employment
+ * Dr. Ethan Cole is a fictional clinician. No qualifications, certifications, employment
  * history, awards, outcomes or personal history are stated, and none may be added here.
  * TODO(owner): replace this page with the real clinician's approved biography, verified
  * credentials and an authorized portrait before launch.
@@ -17,7 +17,7 @@ import { seo } from "@/lib/seo";
 export const Route = createFileRoute("/about")({
   head: () =>
     seo({
-      title: "Meet Dr. Morgan Ellis, Allergy & Immunology Specialist",
+      title: "Meet Dr. Ethan Cole, Allergy & Immunology Specialist",
       description:
         "An illustrative clinician profile for Immune Compass Health, showing the educational, team-based approach to complex immune health that this website concept is built around.",
       path: "/about",
@@ -98,7 +98,7 @@ function AboutPage() {
           </p>
         </div>
         <Note tone="outline" className="mt-10">
-          Dr. Morgan Ellis is a fictional clinician created for this website concept. The name and
+          Dr. Ethan Cole is a fictional clinician created for this website concept. The name and
           profile do not describe a real person or operating practice. The stock photograph by Usman
           Yousaf is licensed through Unsplash and does not depict Dr. Ellis. No qualifications or
           professional history are stated; a real clinician’s verified details would appear here.

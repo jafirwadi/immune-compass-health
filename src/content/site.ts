@@ -3,7 +3,7 @@ import type { To } from "@/lib/paths";
 export const BRAND = {
   name: "Immune Compass Health",
   tagline: "A clearer path through complex immune health.",
-  clinician: "Dr. Morgan Ellis",
+  clinician: "Dr. Ethan Cole",
   clinicianRole: "Allergy & Immunology Specialist",
   clinicianNote: "Illustrative clinician profile",
   conceptNote:

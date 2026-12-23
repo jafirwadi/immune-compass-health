@@ -247,7 +247,7 @@ function Home() {
           <div>
             <h2 className="text-3xl sm:text-[2.35rem]">Education first, with a specialist’s eye for detail</h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              Dr. Morgan Ellis, Allergy & Immunology Specialist, is the illustrative clinician profile featured in this concept. The profile shows the approach the site is built around: clear explanations, respect for the evidence, and time to be heard.
+              Dr. Ethan Cole, Allergy & Immunology Specialist, is the illustrative clinician profile featured in this concept. The profile shows the approach the site is built around: clear explanations, respect for the evidence, and time to be heard.
             </p>
             <p className="mt-4 text-muted-foreground">
               That approach means working alongside rheumatologists, eye care clinicians, dentists and primary care, who each have a role in caring for people with complex immune conditions.

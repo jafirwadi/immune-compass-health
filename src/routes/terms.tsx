@@ -25,7 +25,7 @@ function TermsPage() {
           heading: "About this website",
           body: (
             <p>
-              Immune Compass Health is a website concept prepared to present a proposed redesign. It does not represent an operating clinic, and the featured clinician, Dr. Morgan Ellis, is an illustrative profile rather than a real person. Services are described in general terms and may not reflect what is currently
+              Immune Compass Health is a website concept prepared to present a proposed redesign. It does not represent an operating clinic, and the featured clinician, Dr. Ethan Cole, is an illustrative profile rather than a real person. Services are described in general terms and may not reflect what is currently
               offered.
             </p>
           ),
@@ -72,7 +72,7 @@ function TermsPage() {
           heading: "Content and images",
           body: (
             <p>
-              Text and illustrations were created for this concept. Dr. Morgan Ellis is fictional;
+              Text and illustrations were created for this concept. Dr. Ethan Cole is fictional;
               the stock portrait by{" "}
               <a
                 href="https://unsplash.com/photos/man-in-white-dress-shirt-wearing-black-framed-eyeglasses-pTrhfmj2jDA"
